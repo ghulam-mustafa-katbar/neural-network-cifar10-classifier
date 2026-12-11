@@ -1,0 +1,9 @@
+data_status,run,model,optimizer,learning_rate,epochs,dropout,weight_decay,best_val_loss,best_val_accuracy,test_accuracy,notes
+synthetic_example,1,MLP-128,SGD,0.1,10,0.0,0.0,1.72,0.39,,Illustrative only; not measured
+synthetic_example,2,MLP-128,SGD,0.01,10,0.0,0.0,1.61,0.43,,Illustrative only; not measured
+synthetic_example,3,MLP-128,Adam,0.001,10,0.0,0.0,1.48,0.48,,Illustrative only; not measured
+synthetic_example,4,MLP-512x2,Adam,0.001,10,0.0,0.0,1.39,0.51,,Illustrative only; not measured
+synthetic_example,5,MLP-512x2,Adam,0.001,20,0.0,0.0,1.34,0.54,,Illustrative only; not measured
+synthetic_example,6,MLP-512x2,Adam,0.001,20,0.3,0.0,1.30,0.56,,Illustrative only; not measured
+synthetic_example,7,MLP-512x2,AdamW,0.001,20,0.3,0.01,1.27,0.58,,Illustrative only; not measured
+synthetic_example,8,MLP-512x2,AdamW,0.001,17,0.3,0.01,1.25,0.59,0.57,Illustrative only; not measured
