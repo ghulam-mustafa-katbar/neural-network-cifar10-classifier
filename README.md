@@ -2,6 +2,8 @@
 
 A reproducible PyTorch project for **Module 4: Image Classification on CIFAR-10**. It turns the Colab exercise into a small, installable repository, with a command-line experiment runner, validation-based model selection, a held-out test evaluation, and an explicitly illustrative example summary.
 
+**Author:** Ghulam Mustafa
+
 > **Important:** The numbers in [`reports/example_experiment_summary.csv`](reports/example_experiment_summary.csv) are synthetic demonstration data, not results from training. Run the experiments on your own hardware to produce genuine metrics.
 
 ## What this project does
@@ -43,7 +45,7 @@ Install the package and dependencies in a virtual environment:
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\\Scripts\\activate
+source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -e .
 ```
